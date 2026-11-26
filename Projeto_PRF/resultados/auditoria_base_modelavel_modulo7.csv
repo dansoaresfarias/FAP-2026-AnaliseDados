@@ -1,0 +1,20 @@
+﻿variavel;decisao;justificativa
+uf;Manter;"Contexto geográfico; 27 categorias."
+br_formatada;Remover (testada no Bloco 5);"115 categorias; no Bloco 5 entra agrupada nas BRs mais frequentes."
+municipio;Remover;Mais de 1.800 categorias: geraria regras de poucos casos e difíceis de comunicar.
+mes;Manter (numérica);"Sazonalidade; a árvore encontra faixas de meses sozinha."
+trimestre;Remover;Redundante com mes.
+dia_semana;Manter;"Padrão semanal; categórica, pois os dias não têm ordem de intensidade."
+dia_semana_num;Remover;Redundante com dia_semana.
+fim_de_semana;Manter;Resumo binário legível de dia_semana (uma única pergunta na árvore).
+hora;Manter (numérica);A árvore encontra os cortes de horário mais úteis.
+faixa_horaria;Remover;Redundante com hora.
+turno;Remover;Redundante com hora e fase_dia.
+fase_dia;Manter;Luminosidade: pleno dia, plena noite, amanhecer, anoitecer.
+causa_acidente;Manter com cautela;"Causa presumida, registrada após o acidente; categorias raras são agrupadas."
+tipo_acidente;Manter com cautela;Descreve a dinâmica do acidente, registrada após o fato.
+condicao_metereologica;Manter;Condição ambiental.
+tipo_pista;Manter;Simples, dupla ou múltipla.
+tracado_via;Transformar (Bloco 5);"Texto em formato de lista com mais de 600 combinações; vira indicadores 0/1 no Bloco 5."
+uso_solo;Manter;"SIM = trecho urbano; NÃO = trecho rural."
+acidente_fatal;Alvo (y);Variável-alvo: 1 se mortos >= 1.
